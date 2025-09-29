@@ -7,5 +7,5 @@ export default defineConfig({
   optimizeDeps: {
     exclude: ['lucide-react'],
   },
-  base: '/Muslim-Nagar-Darbar-Sharif/',
+  base: '/',
 });
